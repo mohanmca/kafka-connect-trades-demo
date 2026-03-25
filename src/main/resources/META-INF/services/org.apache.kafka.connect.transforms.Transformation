@@ -1,0 +1,2 @@
+com.example.kafkaconnect.transforms.PreservePayloadJson
+com.example.kafkaconnect.transforms.ProjectTradeColumns

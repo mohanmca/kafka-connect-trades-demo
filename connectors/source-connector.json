@@ -1,0 +1,8 @@
+{
+  "connector.class": "com.example.kafkaconnect.source.TradeSourceConnector",
+  "tasks.max": "1",
+  "topic": "trade-events",
+  "poll.interval.ms": "1000",
+  "batch.size": "5",
+  "symbols": "AAPL,MSFT,NVDA,TSLA,AMZN"
+}

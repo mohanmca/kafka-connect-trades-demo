@@ -1,0 +1,15 @@
+{
+  "connector.class": "com.example.kafkaconnect.sink.H2TradeSinkConnector",
+  "tasks.max": "1",
+  "topics": "trade-events",
+  "connection.url": "jdbc:h2:tcp://h2:1521//opt/h2-data/trades",
+  "connection.user": "sa",
+  "connection.password": "",
+  "table.name": "trades",
+  "transforms": "preservePayload,projectColumns",
+  "transforms.preservePayload.type": "com.example.kafkaconnect.transforms.PreservePayloadJson",
+  "transforms.preservePayload.field.name": "payload_json",
+  "transforms.projectColumns.type": "com.example.kafkaconnect.transforms.ProjectTradeColumns",
+  "transforms.projectColumns.fields": "trade_id,account_id,timestamp",
+  "transforms.projectColumns.payload.field": "payload_json"
+}

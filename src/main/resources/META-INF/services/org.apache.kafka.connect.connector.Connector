@@ -1,0 +1,2 @@
+com.example.kafkaconnect.source.TradeSourceConnector
+com.example.kafkaconnect.sink.H2TradeSinkConnector
